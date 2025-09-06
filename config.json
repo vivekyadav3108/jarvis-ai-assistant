@@ -1,0 +1,25 @@
+{
+  "weather_api_key": "",
+  "news_api_key": "",
+  "preferred_language": "en",
+  "voice_sensitivity": 0.5,
+  "offline_mode": true,
+  "wake_word": "jarvis",
+  "tts_voice": "male",
+  "tts_rate": 180,
+  "tts_volume": 0.9,
+  "face_recognition_enabled": true,
+  "ar_mode_enabled": false,
+  "web_dashboard_port": 5000,
+  "mobile_app_enabled": false,
+  "multilingual_support": {
+    "enabled": false,
+    "languages": ["en", "es", "fr", "de", "it"]
+  },
+  "advanced_features": {
+    "weather_location": "New York",
+    "news_country": "us",
+    "screenshot_directory": "screenshots",
+    "log_level": "INFO"
+  }
+}

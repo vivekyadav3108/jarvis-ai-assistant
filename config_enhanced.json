@@ -1,0 +1,42 @@
+{
+  "weather_api_key": "",
+  "news_api_key": "",
+  "preferred_language": "en",
+  "voice_sensitivity": 0.5,
+  "offline_mode": true,
+  "wake_word": "jarvis",
+  "tts_rate": 180,
+  "tts_volume": 0.9,
+  "enhanced_access": {
+    "file_operations": true,
+    "system_monitoring": true,
+    "app_control": true,
+    "media_control": true,
+    "network_access": true,
+    "automation": true,
+    "screen_capture": true,
+    "camera_access": true
+  },
+  "security_settings": {
+    "require_confirmation_for_deletion": true,
+    "limit_file_access_to_user_directory": false,
+    "allow_app_termination": true,
+    "allow_system_commands": true,
+    "max_file_search_depth": 5
+  },
+  "automation_rules": {
+    "auto_organize_downloads": false,
+    "auto_backup_screenshots": true,
+    "monitor_system_health": true,
+    "smart_app_management": true
+  },
+  "advanced_features": {
+    "weather_location": "New York",
+    "news_country": "us",
+    "screenshot_directory": "screenshots",
+    "recording_directory": "recordings",
+    "log_level": "INFO",
+    "face_recognition_confidence": 0.6,
+    "voice_activation_threshold": 0.5
+  }
+}

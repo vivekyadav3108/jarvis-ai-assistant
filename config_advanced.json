@@ -1,0 +1,91 @@
+{
+  "system": {
+    "debug_mode": true,
+    "log_level": "INFO",
+    "max_log_files": 10,
+    "startup_sound": true,
+    "auto_update": false
+  },
+  "voice": {
+    "wake_word": "jarvis",
+    "language": "en-US",
+    "speech_timeout": 5,
+    "phrase_timeout": 1,
+    "energy_threshold": 4000,
+    "tts_engine": "pyttsx3",
+    "tts_rate": 180,
+    "tts_volume": 0.9,
+    "voice_id": "com.apple.speech.synthesis.voice.daniel"
+  },
+  "vision": {
+    "face_recognition_enabled": true,
+    "gesture_recognition_enabled": true,
+    "emotion_detection_enabled": true,
+    "object_detection_enabled": true,
+    "camera_index": 0,
+    "face_detection_model": "hog",
+    "recognition_tolerance": 0.6
+  },
+  "llm": {
+    "primary_provider": "ollama",
+    "ollama_model": "llama2",
+    "openai_model": "gpt-3.5-turbo",
+    "max_tokens": 150,
+    "temperature": 0.7,
+    "context_window": 4000
+  },
+  "memory": {
+    "enabled": true,
+    "max_conversations": 1000,
+    "context_retention_days": 30,
+    "learning_enabled": true,
+    "vector_db_path": "data/memory.db"
+  },
+  "automation": {
+    "app_control_enabled": true,
+    "file_operations_enabled": true,
+    "system_commands_enabled": true,
+    "screenshot_directory": "screenshots",
+    "allowed_apps": [
+      "Safari",
+      "Chrome",
+      "Firefox",
+      "Terminal",
+      "Finder",
+      "Mail",
+      "Calendar",
+      "Notes",
+      "Calculator",
+      "Music"
+    ]
+  },
+  "api_keys": {
+    "openai_api_key": "",
+    "weather_api_key": "",
+    "news_api_key": "",
+    "google_api_key": "",
+    "elevenlabs_api_key": ""
+  },
+  "iot": {
+    "mqtt_enabled": false,
+    "mqtt_broker": "localhost",
+    "mqtt_port": 1883,
+    "smart_home_enabled": false
+  },
+  "security": {
+    "face_auth_required": false,
+    "command_confirmation": false,
+    "restricted_commands": [
+      "shutdown",
+      "restart",
+      "delete"
+    ],
+    "max_failed_attempts": 3
+  },
+  "performance": {
+    "max_concurrent_tasks": 5,
+    "memory_cleanup_interval": 300,
+    "cpu_usage_limit": 80,
+    "response_timeout": 30
+  }
+}
